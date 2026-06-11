@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngọc PC Premium - Tương Lai Công Nghệ</title>
+    <style>
+        /* --- THIẾT KẾ GIAO DIỆN WHITE & NEON BLUE --- */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1a1a24;
+            --neon-blue: #00f0ff;
+            --shadow-neon: 0 0 10px rgba(0, 240, 255, 0.6);
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 1px solid rgba(0, 240, 255, 0.3);
+        }
+
+        h1 {
+            color: var(--text-color);
+            font-size: 3rem;
+            letter-spacing: 2px;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .neon-text {
+            color: var(--neon-blue);
+            text-shadow: var(--shadow-neon);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Khung dịch vụ phong cách tương lai */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .service-box {
+            background: #fcfcfc;
+            border: 2px solid var(--neon-blue);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 240, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .service-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 240, 255, 0.4);
+            background: #ffffff;
+        }
+
+        .service-box h3 {
+            margin-top: 0;
+            color: var(--text-color);
+            border-bottom: 2px solid var(--neon-blue);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* --- GIAO DIỆN CHAT AGENT AI --- */
+        .chat-section {
+            margin-top: 60px;
+            border: 2px solid var(--neon-blue);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-neon);
+        }
+
+        .chat-header {
+            background: var(--text-color);
+            color: var(--neon-blue);
+            padding: 15px;
+            font-weight: bold;
+            text-shadow: var(--shadow-neon);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-box {
+            height: 350px;
+            overflow-y: auto;
+            padding: 20px;
+            background: #fafafa;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .message {
+            max-width: 75%;
+            padding: 12px 16px;
+            border-radius: 15px;
+            line-height: 1.4;
+        }
+
+        .bot-msg {
+            background: #eef2f3;
+            color: #1a1a24;
+            align-self: flex-start;
+            border-bottom-left-radius: 2px;
+            border-left: 4px solid var(--neon-blue);
+        }
+
+        .user-msg {
+            background: var(--neon-blue);
+            color: #000;
+            font-weight: 500;
+            align-self: flex-end;
+            border-bottom-right-radius: 2px;
+            box-shadow: 0 0 8px rgba(0, 240, 255, 0.4);
+        }
+
+        .chat-input-area {
+            display: flex;
+            border-top: 1px solid #eee;
+            background: #fff;
+        }
+
+        .chat-input-area input {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+        }
+
+        .chat-input-area button {
+            background: var(--neon-blue);
+            color: #000;
+            border: none;
+            padding: 0 25px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .chat-input-area button:hover {
+            background: #00c8d6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Ngọc PC <span class="neon-text">Premium</span></h1>
+        <p style="color: #666; margin-top: 10px;">Nâng Cấp Hiện Tại - Kiến Tạo Tương Lai</p>
+    </header>
+
+    <div class="container">
+        <!-- Phần Dịch Vụ -->
+        <h2 style="text-align: center; margin-bottom: 40px;">🌐 DỊCH VỤ CỦA CHÚNG TÔI</h2>
+        <div class="services-grid">
+            <div class="service-box">
+                <h3>⚡ Sửa Chữa & Lắp Ráp</h3>
+                <p>Khắc phục sự cố phần cứng, phần mềm từ PC văn phòng đến Super Workstation. Thiết kế cấu hình PC Custom tối ưu theo nhu cầu.</p>
+            </div>
+            <div class="service-box">
+                <h3>🛡️ Dịch Vụ Bảo Hành</h3>
+                <p>Chế độ bảo hành Premium siêu tốc, lỗi là đổi mới. Đội ngũ kỹ thuật hỗ trợ tận tình, xử lý triệt để mọi vấn đề phát sinh.</p>
+            </div>
+            <div class="service-box">
+                <h3>🛒 Linh Kiện Hi-End</h3>
+                <p>Phân phối linh kiện máy tính chính hãng từ các thương hiệu lớn độc quyền. Hàng mới 100%, bảo hành dài hạn, giá cạnh tranh.</p>
+            </div>
+        </div>
+
+        <!-- Phần AI Chat Agent -->
+        <div class="chat-section">
+            <div class="chat-header">
+                <span>🤖 AI AGENT TƯ VẤN TRỰC TUYẾN</span>
+                <span style="font-size: 12px; color: #888;">Powered by Gemini</span>
+            </div>
+            <div class="chat-box" id="chatBox">
+                <div class="message bot-msg">
+                    Xin chào! Mình là Trợ lý AI của Ngọc PC Premium. Mình có thể giúp gì cho bạn về lắp ráp, sửa chữa hoặc chọn linh kiện máy tính ạ?
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="userInput" placeholder="Nhập câu hỏi của bạn tại đây..." onkeypress="handleKeyPress(event)">
+                <button onclick="sendMessage()">GỬI</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- --- XỬ LÝ AI AGENT BẰNG JAVASCRIPT --- -->
+    <script>
+        // ⚠️ THAY API KEY CỦA BẠN VÀO ĐÂY ĐỂ AI CHẠY ĐƯỢC ĐƯỢC
+        const GEMINI_API_KEY = "VUI_LÒNG_DÁN_API_KEY_GEMINI_VÀO_ĐÂY"; 
+
+        const aiContext = `Bạn là Chatbot AI tư vấn của cửa hàng 'Ngọc PC Premium' - trung tâm sửa chữa, lắp ráp máy tính và linh kiện hi-end phong cách tương lai. Trả lời ngắn gọn, lịch sự, công nghệ. Tập trung vào 3 dịch vụ: Sửa chữa lắp ráp, Bảo hành siêu tốc, Linh kiện chính hãng. Nếu khách hỏi ngoài lề, khéo léo từ chối.`;
+
+        async function sendMessage() {
+            const inputField = document.getElementById('userInput');
+            const chatBox = document.getElementById('chatBox');
+            const text = inputField.value.trim();
+            
+            if (!text) return;
+
+            // 1. Hiển thị tin nhắn của khách
+            appendMessage(text, 'user-msg');
+            inputField.value = '';
+
+            // Kiểm tra nếu chưa điền API Key
+            if(GEMINI_API_KEY.includes("VUI_LÒNG_DÁN")) {
+                setTimeout(() => {
+                    appendMessage("(Chế độ Demo) Bạn chưa cấu hình API Key trong code nên AI chưa thể phản hồi thực tế được.", 'bot-msg');
+                }, 1000);
+                return;
+            }
+
+            // 2. Gọi API Gemini trực tiếp từ trình duyệt
+            try {
+                const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        contents: [{ parts: [{ text: `${aiContext}\nKhách hàng: ${text}\nAI tư vấn:` }] }]
+                    })
+                });
+
+                const data = await response.json();
+                const aiReply = data.candidates[0].content.parts[0].text;
+                appendMessage(aiReply, 'bot-msg');
+            } catch (error) {
+                appendMessage("Hệ thống AI đang bận, bạn vui lòng thử lại sau nhé!", 'bot-msg');
+                console.error(error);
+            }
+        }
+
+        function appendMessage(text, className) {
+            const chatBox = document.getElementById('chatBox');
+            const msgDiv = document.createElement('div');
+            msgDiv.className = `message ${className}`;
+            msgDiv.innerText = text;
+            chatBox.appendChild(msgDiv);
+            chatBox.scrollTop = chatBox.scrollHeight; // Tự cuộn xuống dưới
+        }
+
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+    </script>
+</body>
+</html>
