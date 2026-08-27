@@ -187,12 +187,12 @@
 
         <div class="chat-section">
             <div class="chat-header">
-                <span>🤖 AI AGENT TƯ VẤN TRỰC TUYẾN</span>
+                <span>🤖 TƯ VẤN TRỰC TUYẾN</span>
                 <span style="font-size: 12px; color: #888;">Powered by Gemini</span>
             </div>
             <div class="chat-box" id="chatBox">
                 <div class="message bot-msg">
-                    Xin chào! Mình là Trợ lý AI của Ngọc PC Premium. Mình có thể giúp gì cho bạn về lắp ráp, sửa chữa hoặc chọn linh kiện máy tính ạ?
+                    Xin chào! Mình là Trợ lý của Ngọc PC Premium. Mình có thể giúp gì cho bạn về lắp ráp, sửa chữa hoặc chọn linh kiện máy tính ạ?
                 </div>
             </div>
             <div class="chat-input-area">
@@ -206,7 +206,7 @@
         // ⚠️ THAY API KEY CỦA BẠN VÀO ĐÂY ĐỂ AI CHẠY ĐƯỢC ĐƯỢC
         const GEMINI_API_KEY = "VUI_LÒNG_DÁN_API_KEY_GEMINI_VÀO_ĐÂY"; 
 
-        const aiContext = `Bạn là Chatbot AI tư vấn của cửa hàng 'Ngọc PC Premium' - trung tâm sửa chữa, lắp ráp máy tính và linh kiện hi-end phong cách tương lai. Trả lời ngắn gọn, lịch sự, công nghệ. Tập trung vào 3 dịch vụ: Sửa chữa lắp ráp, Bảo hành siêu tốc, Linh kiện chính hãng. Nếu khách hỏi ngoài lề, khéo léo từ chối.`;
+        const aiContext = `Bạn là Chatbot tư vấn của cửa hàng 'Ngọc PC Premium' - trung tâm sửa chữa, lắp ráp máy tính và linh kiện hi-end phong cách tương lai. Trả lời ngắn gọn, lịch sự, công nghệ. Tập trung vào 3 dịch vụ: Sửa chữa lắp ráp, Bảo hành siêu tốc, Linh kiện chính hãng. Nếu khách hỏi ngoài lề, khéo léo từ chối.`;
 
         async function sendMessage() {
             const inputField = document.getElementById('userInput');
@@ -241,7 +241,7 @@
                 const aiReply = data.candidates[0].content.parts[0].text;
                 appendMessage(aiReply, 'bot-msg');
             } catch (error) {
-                appendMessage("Hệ thống AI đang bận, bạn vui lòng thử lại sau nhé!", 'bot-msg');
+                appendMessage("Hệ thống đang bận, bạn vui lòng thử lại sau nhé!", 'bot-msg');
                 console.error(error);
             }
         }
